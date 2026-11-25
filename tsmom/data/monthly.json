@@ -1,0 +1,1948 @@
+[
+  {
+    "month": "2003-08",
+    "base": 0.006979,
+    "volcond": 0.006979,
+    "market": 0.0233,
+    "sample": "in"
+  },
+  {
+    "month": "2003-09",
+    "base": 0.011115,
+    "volcond": 0.011115,
+    "market": -0.0124,
+    "sample": "in"
+  },
+  {
+    "month": "2003-10",
+    "base": 0.015791,
+    "volcond": 0.015791,
+    "market": 0.0608,
+    "sample": "in"
+  },
+  {
+    "month": "2003-11",
+    "base": 0.010057,
+    "volcond": 0.010057,
+    "market": 0.0135,
+    "sample": "in"
+  },
+  {
+    "month": "2003-12",
+    "base": 0.028842,
+    "volcond": 0.028842,
+    "market": 0.0429,
+    "sample": "in"
+  },
+  {
+    "month": "2004-01",
+    "base": 0.014044,
+    "volcond": 0.014044,
+    "market": 0.0215,
+    "sample": "in"
+  },
+  {
+    "month": "2004-02",
+    "base": 0.010748,
+    "volcond": 0.010748,
+    "market": 0.014,
+    "sample": "in"
+  },
+  {
+    "month": "2004-03",
+    "base": 0.010235,
+    "volcond": 0.010235,
+    "market": -0.0132,
+    "sample": "in"
+  },
+  {
+    "month": "2004-04",
+    "base": -0.04333,
+    "volcond": -0.04333,
+    "market": -0.0182,
+    "sample": "in"
+  },
+  {
+    "month": "2004-05",
+    "base": 0.007693,
+    "volcond": 0.007693,
+    "market": 0.0118,
+    "sample": "in"
+  },
+  {
+    "month": "2004-06",
+    "base": 0.009709,
+    "volcond": 0.009709,
+    "market": 0.0186,
+    "sample": "in"
+  },
+  {
+    "month": "2004-07",
+    "base": -0.022578,
+    "volcond": -0.022578,
+    "market": -0.0404,
+    "sample": "in"
+  },
+  {
+    "month": "2004-08",
+    "base": 0.015244,
+    "volcond": 0.015244,
+    "market": 0.0008,
+    "sample": "in"
+  },
+  {
+    "month": "2004-09",
+    "base": 0.010956,
+    "volcond": 0.010956,
+    "market": 0.016,
+    "sample": "in"
+  },
+  {
+    "month": "2004-10",
+    "base": 0.01877,
+    "volcond": 0.01877,
+    "market": 0.0142,
+    "sample": "in"
+  },
+  {
+    "month": "2004-11",
+    "base": 0.019693,
+    "volcond": 0.019693,
+    "market": 0.0453,
+    "sample": "in"
+  },
+  {
+    "month": "2004-12",
+    "base": 0.025079,
+    "volcond": 0.025079,
+    "market": 0.0341,
+    "sample": "in"
+  },
+  {
+    "month": "2005-01",
+    "base": -0.01165,
+    "volcond": -0.01165,
+    "market": -0.0275,
+    "sample": "in"
+  },
+  {
+    "month": "2005-02",
+    "base": 0.007569,
+    "volcond": 0.007569,
+    "market": 0.0188,
+    "sample": "in"
+  },
+  {
+    "month": "2005-03",
+    "base": -0.017364,
+    "volcond": -0.017364,
+    "market": -0.0193,
+    "sample": "in"
+  },
+  {
+    "month": "2005-04",
+    "base": -0.008467,
+    "volcond": -0.008467,
+    "market": -0.026,
+    "sample": "in"
+  },
+  {
+    "month": "2005-05",
+    "base": 0.00943,
+    "volcond": 0.00943,
+    "market": 0.0365,
+    "sample": "in"
+  },
+  {
+    "month": "2005-06",
+    "base": 0.00936,
+    "volcond": 0.00936,
+    "market": 0.0058,
+    "sample": "in"
+  },
+  {
+    "month": "2005-07",
+    "base": -1.7e-05,
+    "volcond": -1.7e-05,
+    "market": 0.0392,
+    "sample": "in"
+  },
+  {
+    "month": "2005-08",
+    "base": 0.013149,
+    "volcond": 0.013149,
+    "market": -0.012,
+    "sample": "in"
+  },
+  {
+    "month": "2005-09",
+    "base": 0.001762,
+    "volcond": 0.001762,
+    "market": 0.0048,
+    "sample": "in"
+  },
+  {
+    "month": "2005-10",
+    "base": -0.021547,
+    "volcond": -0.021547,
+    "market": -0.0204,
+    "sample": "in"
+  },
+  {
+    "month": "2005-11",
+    "base": 0.015903,
+    "volcond": 0.015903,
+    "market": 0.0361,
+    "sample": "in"
+  },
+  {
+    "month": "2005-12",
+    "base": 0.012699,
+    "volcond": 0.012699,
+    "market": -0.0024,
+    "sample": "in"
+  },
+  {
+    "month": "2006-01",
+    "base": 0.03229,
+    "volcond": 0.03229,
+    "market": 0.0303,
+    "sample": "in"
+  },
+  {
+    "month": "2006-02",
+    "base": -0.001828,
+    "volcond": -0.001828,
+    "market": -0.003,
+    "sample": "in"
+  },
+  {
+    "month": "2006-03",
+    "base": 0.019039,
+    "volcond": 0.019039,
+    "market": 0.0147,
+    "sample": "in"
+  },
+  {
+    "month": "2006-04",
+    "base": 0.017943,
+    "volcond": 0.017943,
+    "market": 0.0073,
+    "sample": "in"
+  },
+  {
+    "month": "2006-05",
+    "base": -0.021922,
+    "volcond": -0.021922,
+    "market": -0.0356,
+    "sample": "in"
+  },
+  {
+    "month": "2006-06",
+    "base": 0.000353,
+    "volcond": 0.000353,
+    "market": -0.0034,
+    "sample": "in"
+  },
+  {
+    "month": "2006-07",
+    "base": -0.006444,
+    "volcond": -0.006444,
+    "market": -0.0077,
+    "sample": "in"
+  },
+  {
+    "month": "2006-08",
+    "base": -0.007197,
+    "volcond": -0.007197,
+    "market": 0.0203,
+    "sample": "in"
+  },
+  {
+    "month": "2006-09",
+    "base": -0.0034,
+    "volcond": -0.0034,
+    "market": 0.0184,
+    "sample": "in"
+  },
+  {
+    "month": "2006-10",
+    "base": 0.010742,
+    "volcond": 0.010742,
+    "market": 0.0322,
+    "sample": "in"
+  },
+  {
+    "month": "2006-11",
+    "base": 0.016601,
+    "volcond": 0.016601,
+    "market": 0.017,
+    "sample": "in"
+  },
+  {
+    "month": "2006-12",
+    "base": 0.005879,
+    "volcond": 0.005879,
+    "market": 0.0085,
+    "sample": "in"
+  },
+  {
+    "month": "2007-01",
+    "base": 0.007389,
+    "volcond": 0.007389,
+    "market": 0.0138,
+    "sample": "in"
+  },
+  {
+    "month": "2007-02",
+    "base": -0.016654,
+    "volcond": -0.016654,
+    "market": -0.0196,
+    "sample": "in"
+  },
+  {
+    "month": "2007-03",
+    "base": 0.002822,
+    "volcond": 0.002822,
+    "market": 0.0071,
+    "sample": "in"
+  },
+  {
+    "month": "2007-04",
+    "base": 0.00967,
+    "volcond": 0.00967,
+    "market": 0.0349,
+    "sample": "in"
+  },
+  {
+    "month": "2007-05",
+    "base": -0.000503,
+    "volcond": -0.000503,
+    "market": 0.0324,
+    "sample": "in"
+  },
+  {
+    "month": "2007-06",
+    "base": -0.006508,
+    "volcond": -0.006508,
+    "market": -0.0196,
+    "sample": "in"
+  },
+  {
+    "month": "2007-07",
+    "base": -0.00914,
+    "volcond": -0.00914,
+    "market": -0.0372,
+    "sample": "in"
+  },
+  {
+    "month": "2007-08",
+    "base": -6.9e-05,
+    "volcond": -6.9e-05,
+    "market": 0.0094,
+    "sample": "in"
+  },
+  {
+    "month": "2007-09",
+    "base": 0.013092,
+    "volcond": 0.006323,
+    "market": 0.0322,
+    "sample": "in"
+  },
+  {
+    "month": "2007-10",
+    "base": 0.020562,
+    "volcond": 0.020456,
+    "market": 0.0179,
+    "sample": "in"
+  },
+  {
+    "month": "2007-11",
+    "base": -0.006171,
+    "volcond": -0.006171,
+    "market": -0.048,
+    "sample": "in"
+  },
+  {
+    "month": "2007-12",
+    "base": 0.003956,
+    "volcond": 0.00178,
+    "market": -0.0087,
+    "sample": "in"
+  },
+  {
+    "month": "2008-01",
+    "base": 0.002287,
+    "volcond": 0.002206,
+    "market": -0.0632,
+    "sample": "in"
+  },
+  {
+    "month": "2008-02",
+    "base": 0.017705,
+    "volcond": 0.0087,
+    "market": -0.0309,
+    "sample": "in"
+  },
+  {
+    "month": "2008-03",
+    "base": -0.001085,
+    "volcond": -0.001172,
+    "market": -0.0094,
+    "sample": "in"
+  },
+  {
+    "month": "2008-04",
+    "base": -0.009625,
+    "volcond": -0.004969,
+    "market": 0.0461,
+    "sample": "in"
+  },
+  {
+    "month": "2008-05",
+    "base": -0.004745,
+    "volcond": -0.004868,
+    "market": 0.0187,
+    "sample": "in"
+  },
+  {
+    "month": "2008-06",
+    "base": 0.019205,
+    "volcond": 0.019205,
+    "market": -0.0843,
+    "sample": "in"
+  },
+  {
+    "month": "2008-07",
+    "base": -0.005361,
+    "volcond": -0.005361,
+    "market": -0.0075,
+    "sample": "in"
+  },
+  {
+    "month": "2008-08",
+    "base": -0.005764,
+    "volcond": -0.003048,
+    "market": 0.0153,
+    "sample": "in"
+  },
+  {
+    "month": "2008-09",
+    "base": 0.022496,
+    "volcond": 0.02238,
+    "market": -0.0935,
+    "sample": "in"
+  },
+  {
+    "month": "2008-10",
+    "base": 0.018863,
+    "volcond": 0.009251,
+    "market": -0.172,
+    "sample": "in"
+  },
+  {
+    "month": "2008-11",
+    "base": 0.016792,
+    "volcond": 0.008396,
+    "market": -0.0774,
+    "sample": "in"
+  },
+  {
+    "month": "2008-12",
+    "base": -0.007155,
+    "volcond": -0.003578,
+    "market": 0.0177,
+    "sample": "in"
+  },
+  {
+    "month": "2009-01",
+    "base": 0.004947,
+    "volcond": 0.002474,
+    "market": -0.0809,
+    "sample": "in"
+  },
+  {
+    "month": "2009-02",
+    "base": 0.009258,
+    "volcond": 0.004629,
+    "market": -0.1014,
+    "sample": "in"
+  },
+  {
+    "month": "2009-03",
+    "base": -0.009226,
+    "volcond": -0.004613,
+    "market": 0.0901,
+    "sample": "in"
+  },
+  {
+    "month": "2009-04",
+    "base": -0.01367,
+    "volcond": -0.006835,
+    "market": 0.1017,
+    "sample": "in"
+  },
+  {
+    "month": "2009-05",
+    "base": -0.022126,
+    "volcond": -0.011063,
+    "market": 0.052,
+    "sample": "in"
+  },
+  {
+    "month": "2009-06",
+    "base": -0.000469,
+    "volcond": -0.000235,
+    "market": 0.0042,
+    "sample": "in"
+  },
+  {
+    "month": "2009-07",
+    "base": -0.005741,
+    "volcond": -0.005819,
+    "market": 0.0774,
+    "sample": "in"
+  },
+  {
+    "month": "2009-08",
+    "base": -0.001014,
+    "volcond": -0.001014,
+    "market": 0.0333,
+    "sample": "in"
+  },
+  {
+    "month": "2009-09",
+    "base": 0.001727,
+    "volcond": 0.001727,
+    "market": 0.0408,
+    "sample": "in"
+  },
+  {
+    "month": "2009-10",
+    "base": 0.000983,
+    "volcond": 0.000983,
+    "market": -0.0255,
+    "sample": "in"
+  },
+  {
+    "month": "2009-11",
+    "base": 0.01959,
+    "volcond": 0.01959,
+    "market": 0.0558,
+    "sample": "in"
+  },
+  {
+    "month": "2009-12",
+    "base": -0.01125,
+    "volcond": -0.01125,
+    "market": 0.0274,
+    "sample": "in"
+  },
+  {
+    "month": "2010-01",
+    "base": -0.015591,
+    "volcond": -0.015591,
+    "market": -0.0335,
+    "sample": "in"
+  },
+  {
+    "month": "2010-02",
+    "base": 0.005341,
+    "volcond": 0.005341,
+    "market": 0.0339,
+    "sample": "in"
+  },
+  {
+    "month": "2010-03",
+    "base": 0.009997,
+    "volcond": 0.009997,
+    "market": 0.063,
+    "sample": "in"
+  },
+  {
+    "month": "2010-04",
+    "base": 0.003454,
+    "volcond": 0.003454,
+    "market": 0.02,
+    "sample": "in"
+  },
+  {
+    "month": "2010-05",
+    "base": -0.025461,
+    "volcond": -0.025461,
+    "market": -0.079,
+    "sample": "in"
+  },
+  {
+    "month": "2010-06",
+    "base": 0.00544,
+    "volcond": 0.002495,
+    "market": -0.0557,
+    "sample": "in"
+  },
+  {
+    "month": "2010-07",
+    "base": 0.001105,
+    "volcond": 0.000552,
+    "market": 0.0692,
+    "sample": "in"
+  },
+  {
+    "month": "2010-08",
+    "base": 0.011619,
+    "volcond": 0.011463,
+    "market": -0.0477,
+    "sample": "in"
+  },
+  {
+    "month": "2010-09",
+    "base": 0.007496,
+    "volcond": 0.007496,
+    "market": 0.0955,
+    "sample": "in"
+  },
+  {
+    "month": "2010-10",
+    "base": 0.014351,
+    "volcond": 0.014351,
+    "market": 0.0387,
+    "sample": "in"
+  },
+  {
+    "month": "2010-11",
+    "base": -0.011959,
+    "volcond": -0.011959,
+    "market": 0.0059,
+    "sample": "in"
+  },
+  {
+    "month": "2010-12",
+    "base": 0.006862,
+    "volcond": 0.006862,
+    "market": 0.0682,
+    "sample": "in"
+  },
+  {
+    "month": "2011-01",
+    "base": -0.000516,
+    "volcond": -0.000516,
+    "market": 0.0198,
+    "sample": "in"
+  },
+  {
+    "month": "2011-02",
+    "base": 0.013772,
+    "volcond": 0.013772,
+    "market": 0.0348,
+    "sample": "in"
+  },
+  {
+    "month": "2011-03",
+    "base": 0.003925,
+    "volcond": 0.003925,
+    "market": 0.0046,
+    "sample": "in"
+  },
+  {
+    "month": "2011-04",
+    "base": 0.028732,
+    "volcond": 0.028732,
+    "market": 0.029,
+    "sample": "in"
+  },
+  {
+    "month": "2011-05",
+    "base": -0.005284,
+    "volcond": -0.005284,
+    "market": -0.0127,
+    "sample": "in"
+  },
+  {
+    "month": "2011-06",
+    "base": -0.006844,
+    "volcond": -0.006844,
+    "market": -0.0174,
+    "sample": "in"
+  },
+  {
+    "month": "2011-07",
+    "base": 0.013404,
+    "volcond": 0.013404,
+    "market": -0.0235,
+    "sample": "in"
+  },
+  {
+    "month": "2011-08",
+    "base": -0.003028,
+    "volcond": -0.003028,
+    "market": -0.0596,
+    "sample": "in"
+  },
+  {
+    "month": "2011-09",
+    "base": -0.030185,
+    "volcond": -0.015328,
+    "market": -0.0757,
+    "sample": "in"
+  },
+  {
+    "month": "2011-10",
+    "base": -0.007688,
+    "volcond": -0.003844,
+    "market": 0.1134,
+    "sample": "in"
+  },
+  {
+    "month": "2011-11",
+    "base": -0.002665,
+    "volcond": -0.001332,
+    "market": -0.0027,
+    "sample": "in"
+  },
+  {
+    "month": "2011-12",
+    "base": 0.004244,
+    "volcond": 0.002122,
+    "market": 0.0075,
+    "sample": "in"
+  },
+  {
+    "month": "2012-01",
+    "base": 0.00232,
+    "volcond": 0.002185,
+    "market": 0.0505,
+    "sample": "in"
+  },
+  {
+    "month": "2012-02",
+    "base": -0.006058,
+    "volcond": -0.006058,
+    "market": 0.044,
+    "sample": "in"
+  },
+  {
+    "month": "2012-03",
+    "base": -0.002293,
+    "volcond": -0.002293,
+    "market": 0.0311,
+    "sample": "in"
+  },
+  {
+    "month": "2012-04",
+    "base": 0.01007,
+    "volcond": 0.01007,
+    "market": -0.0084,
+    "sample": "in"
+  },
+  {
+    "month": "2012-05",
+    "base": 0.020879,
+    "volcond": 0.020879,
+    "market": -0.0617,
+    "sample": "in"
+  },
+  {
+    "month": "2012-06",
+    "base": -0.008061,
+    "volcond": -0.008061,
+    "market": 0.039,
+    "sample": "in"
+  },
+  {
+    "month": "2012-07",
+    "base": 0.008902,
+    "volcond": 0.008902,
+    "market": 0.0079,
+    "sample": "in"
+  },
+  {
+    "month": "2012-08",
+    "base": -0.006537,
+    "volcond": -0.006537,
+    "market": 0.0254,
+    "sample": "in"
+  },
+  {
+    "month": "2012-09",
+    "base": -0.004248,
+    "volcond": -0.004248,
+    "market": 0.0273,
+    "sample": "in"
+  },
+  {
+    "month": "2012-10",
+    "base": -0.000757,
+    "volcond": -0.000757,
+    "market": -0.0176,
+    "sample": "in"
+  },
+  {
+    "month": "2012-11",
+    "base": 0.003685,
+    "volcond": 0.003685,
+    "market": 0.0078,
+    "sample": "in"
+  },
+  {
+    "month": "2012-12",
+    "base": 0.009297,
+    "volcond": 0.009297,
+    "market": 0.0118,
+    "sample": "in"
+  },
+  {
+    "month": "2013-01",
+    "base": 0.006319,
+    "volcond": 0.006319,
+    "market": 0.0557,
+    "sample": "in"
+  },
+  {
+    "month": "2013-02",
+    "base": 0.00125,
+    "volcond": 0.00125,
+    "market": 0.0129,
+    "sample": "in"
+  },
+  {
+    "month": "2013-03",
+    "base": 0.00934,
+    "volcond": 0.00934,
+    "market": 0.0403,
+    "sample": "in"
+  },
+  {
+    "month": "2013-04",
+    "base": 0.024311,
+    "volcond": 0.024311,
+    "market": 0.0156,
+    "sample": "in"
+  },
+  {
+    "month": "2013-05",
+    "base": -0.02091,
+    "volcond": -0.02091,
+    "market": 0.0281,
+    "sample": "in"
+  },
+  {
+    "month": "2013-06",
+    "base": -0.003057,
+    "volcond": -0.003057,
+    "market": -0.012,
+    "sample": "in"
+  },
+  {
+    "month": "2013-07",
+    "base": 0.006233,
+    "volcond": 0.006233,
+    "market": 0.0565,
+    "sample": "in"
+  },
+  {
+    "month": "2013-08",
+    "base": -0.005299,
+    "volcond": -0.005299,
+    "market": -0.0271,
+    "sample": "in"
+  },
+  {
+    "month": "2013-09",
+    "base": 0.007852,
+    "volcond": 0.007852,
+    "market": 0.0377,
+    "sample": "in"
+  },
+  {
+    "month": "2013-10",
+    "base": 0.004609,
+    "volcond": 0.004609,
+    "market": 0.0417,
+    "sample": "in"
+  },
+  {
+    "month": "2013-11",
+    "base": 0.01039,
+    "volcond": 0.01039,
+    "market": 0.0312,
+    "sample": "in"
+  },
+  {
+    "month": "2013-12",
+    "base": 0.012722,
+    "volcond": 0.012722,
+    "market": 0.028,
+    "sample": "in"
+  },
+  {
+    "month": "2014-01",
+    "base": -0.01599,
+    "volcond": -0.01599,
+    "market": -0.033,
+    "sample": "in"
+  },
+  {
+    "month": "2014-02",
+    "base": -0.008219,
+    "volcond": -0.008219,
+    "market": 0.0468,
+    "sample": "in"
+  },
+  {
+    "month": "2014-03",
+    "base": 0.000721,
+    "volcond": 0.000721,
+    "market": 0.0041,
+    "sample": "in"
+  },
+  {
+    "month": "2014-04",
+    "base": 0.001226,
+    "volcond": 0.001226,
+    "market": -0.0019,
+    "sample": "in"
+  },
+  {
+    "month": "2014-05",
+    "base": -0.009559,
+    "volcond": -0.009559,
+    "market": 0.0204,
+    "sample": "in"
+  },
+  {
+    "month": "2014-06",
+    "base": 0.005345,
+    "volcond": 0.005345,
+    "market": 0.0261,
+    "sample": "in"
+  },
+  {
+    "month": "2014-07",
+    "base": -0.015032,
+    "volcond": -0.015032,
+    "market": -0.0203,
+    "sample": "in"
+  },
+  {
+    "month": "2014-08",
+    "base": 0.013864,
+    "volcond": 0.013864,
+    "market": 0.0424,
+    "sample": "in"
+  },
+  {
+    "month": "2014-09",
+    "base": -0.013371,
+    "volcond": -0.013371,
+    "market": -0.0196,
+    "sample": "in"
+  },
+  {
+    "month": "2014-10",
+    "base": 0.025984,
+    "volcond": 0.025984,
+    "market": 0.0251,
+    "sample": "in"
+  },
+  {
+    "month": "2014-11",
+    "base": 0.015437,
+    "volcond": 0.015437,
+    "market": 0.0256,
+    "sample": "in"
+  },
+  {
+    "month": "2014-12",
+    "base": 0.010926,
+    "volcond": 0.010926,
+    "market": -0.0005,
+    "sample": "in"
+  },
+  {
+    "month": "2015-01",
+    "base": 0.018037,
+    "volcond": 0.018037,
+    "market": -0.0309,
+    "sample": "in"
+  },
+  {
+    "month": "2015-02",
+    "base": 0.000567,
+    "volcond": 0.000567,
+    "market": 0.0614,
+    "sample": "in"
+  },
+  {
+    "month": "2015-03",
+    "base": 0.007973,
+    "volcond": 0.007973,
+    "market": -0.0109,
+    "sample": "in"
+  },
+  {
+    "month": "2015-04",
+    "base": -0.004132,
+    "volcond": -0.004132,
+    "market": 0.006,
+    "sample": "in"
+  },
+  {
+    "month": "2015-05",
+    "base": 0.002921,
+    "volcond": 0.002921,
+    "market": 0.0138,
+    "sample": "in"
+  },
+  {
+    "month": "2015-06",
+    "base": -0.010318,
+    "volcond": -0.010318,
+    "market": -0.0154,
+    "sample": "in"
+  },
+  {
+    "month": "2015-07",
+    "base": 0.016814,
+    "volcond": 0.016814,
+    "market": 0.0157,
+    "sample": "in"
+  },
+  {
+    "month": "2015-08",
+    "base": -0.006252,
+    "volcond": -0.006252,
+    "market": -0.0602,
+    "sample": "in"
+  },
+  {
+    "month": "2015-09",
+    "base": 0.004906,
+    "volcond": 0.002211,
+    "market": -0.0306,
+    "sample": "in"
+  },
+  {
+    "month": "2015-10",
+    "base": -0.009411,
+    "volcond": -0.004705,
+    "market": 0.0775,
+    "sample": "in"
+  },
+  {
+    "month": "2015-11",
+    "base": 0.013883,
+    "volcond": 0.01369,
+    "market": 0.0057,
+    "sample": "in"
+  },
+  {
+    "month": "2015-12",
+    "base": 0.003361,
+    "volcond": 0.003361,
+    "market": -0.0215,
+    "sample": "in"
+  },
+  {
+    "month": "2016-01",
+    "base": 0.007117,
+    "volcond": 0.007117,
+    "market": -0.0574,
+    "sample": "out"
+  },
+  {
+    "month": "2016-02",
+    "base": -0.010653,
+    "volcond": -0.005554,
+    "market": -0.0007,
+    "sample": "out"
+  },
+  {
+    "month": "2016-03",
+    "base": -0.028819,
+    "volcond": -0.028966,
+    "market": 0.0695,
+    "sample": "out"
+  },
+  {
+    "month": "2016-04",
+    "base": -0.003718,
+    "volcond": -0.003718,
+    "market": 0.0091,
+    "sample": "out"
+  },
+  {
+    "month": "2016-05",
+    "base": -0.009297,
+    "volcond": -0.009297,
+    "market": 0.0178,
+    "sample": "out"
+  },
+  {
+    "month": "2016-06",
+    "base": 0.014547,
+    "volcond": 0.014547,
+    "market": -0.0003,
+    "sample": "out"
+  },
+  {
+    "month": "2016-07",
+    "base": 0.010117,
+    "volcond": 0.010117,
+    "market": 0.0394,
+    "sample": "out"
+  },
+  {
+    "month": "2016-08",
+    "base": -0.006299,
+    "volcond": -0.006299,
+    "market": 0.0049,
+    "sample": "out"
+  },
+  {
+    "month": "2016-09",
+    "base": 0.003369,
+    "volcond": 0.003369,
+    "market": 0.0027,
+    "sample": "out"
+  },
+  {
+    "month": "2016-10",
+    "base": -0.017177,
+    "volcond": -0.017177,
+    "market": -0.0201,
+    "sample": "out"
+  },
+  {
+    "month": "2016-11",
+    "base": -0.016729,
+    "volcond": -0.016729,
+    "market": 0.0485,
+    "sample": "out"
+  },
+  {
+    "month": "2016-12",
+    "base": -0.000509,
+    "volcond": -0.000509,
+    "market": 0.0181,
+    "sample": "out"
+  },
+  {
+    "month": "2017-01",
+    "base": 0.01047,
+    "volcond": 0.01047,
+    "market": 0.0194,
+    "sample": "out"
+  },
+  {
+    "month": "2017-02",
+    "base": 0.009443,
+    "volcond": 0.009443,
+    "market": 0.0355,
+    "sample": "out"
+  },
+  {
+    "month": "2017-03",
+    "base": 0.000261,
+    "volcond": 0.000261,
+    "market": 0.0017,
+    "sample": "out"
+  },
+  {
+    "month": "2017-04",
+    "base": 0.000156,
+    "volcond": 0.000156,
+    "market": 0.0108,
+    "sample": "out"
+  },
+  {
+    "month": "2017-05",
+    "base": 0.002468,
+    "volcond": 0.002468,
+    "market": 0.0107,
+    "sample": "out"
+  },
+  {
+    "month": "2017-06",
+    "base": -0.002092,
+    "volcond": -0.002092,
+    "market": 0.0078,
+    "sample": "out"
+  },
+  {
+    "month": "2017-07",
+    "base": 0.005781,
+    "volcond": 0.005781,
+    "market": 0.0188,
+    "sample": "out"
+  },
+  {
+    "month": "2017-08",
+    "base": -0.001588,
+    "volcond": -0.001588,
+    "market": 0.0018,
+    "sample": "out"
+  },
+  {
+    "month": "2017-09",
+    "base": 0.007463,
+    "volcond": 0.007463,
+    "market": 0.0249,
+    "sample": "out"
+  },
+  {
+    "month": "2017-10",
+    "base": 0.008027,
+    "volcond": 0.008027,
+    "market": 0.0225,
+    "sample": "out"
+  },
+  {
+    "month": "2017-11",
+    "base": 0.010941,
+    "volcond": 0.010941,
+    "market": 0.0312,
+    "sample": "out"
+  },
+  {
+    "month": "2017-12",
+    "base": 0.010288,
+    "volcond": 0.010288,
+    "market": 0.0106,
+    "sample": "out"
+  },
+  {
+    "month": "2018-01",
+    "base": 0.024594,
+    "volcond": 0.024594,
+    "market": 0.0558,
+    "sample": "out"
+  },
+  {
+    "month": "2018-02",
+    "base": -0.028516,
+    "volcond": -0.028516,
+    "market": -0.0364,
+    "sample": "out"
+  },
+  {
+    "month": "2018-03",
+    "base": -0.000695,
+    "volcond": -0.000674,
+    "market": -0.0235,
+    "sample": "out"
+  },
+  {
+    "month": "2018-04",
+    "base": -0.00451,
+    "volcond": -0.002255,
+    "market": 0.0029,
+    "sample": "out"
+  },
+  {
+    "month": "2018-05",
+    "base": -0.007852,
+    "volcond": -0.008035,
+    "market": 0.0263,
+    "sample": "out"
+  },
+  {
+    "month": "2018-06",
+    "base": -0.001433,
+    "volcond": -0.001433,
+    "market": 0.0049,
+    "sample": "out"
+  },
+  {
+    "month": "2018-07",
+    "base": 0.00466,
+    "volcond": 0.00466,
+    "market": 0.032,
+    "sample": "out"
+  },
+  {
+    "month": "2018-08",
+    "base": 0.004943,
+    "volcond": 0.004943,
+    "market": 0.0346,
+    "sample": "out"
+  },
+  {
+    "month": "2018-09",
+    "base": 0.007003,
+    "volcond": 0.007003,
+    "market": 0.0006,
+    "sample": "out"
+  },
+  {
+    "month": "2018-10",
+    "base": -0.006553,
+    "volcond": -0.006553,
+    "market": -0.0764,
+    "sample": "out"
+  },
+  {
+    "month": "2018-11",
+    "base": -0.00992,
+    "volcond": -0.005257,
+    "market": 0.0171,
+    "sample": "out"
+  },
+  {
+    "month": "2018-12",
+    "base": -0.009831,
+    "volcond": -0.010054,
+    "market": -0.0955,
+    "sample": "out"
+  },
+  {
+    "month": "2019-01",
+    "base": -0.032334,
+    "volcond": -0.016448,
+    "market": 0.0836,
+    "sample": "out"
+  },
+  {
+    "month": "2019-02",
+    "base": 0.000962,
+    "volcond": 0.00089,
+    "market": 0.0342,
+    "sample": "out"
+  },
+  {
+    "month": "2019-03",
+    "base": 0.011833,
+    "volcond": 0.011833,
+    "market": 0.011,
+    "sample": "out"
+  },
+  {
+    "month": "2019-04",
+    "base": -0.000164,
+    "volcond": -0.000164,
+    "market": 0.0397,
+    "sample": "out"
+  },
+  {
+    "month": "2019-05",
+    "base": 0.012015,
+    "volcond": 0.012015,
+    "market": -0.0692,
+    "sample": "out"
+  },
+  {
+    "month": "2019-06",
+    "base": -0.007457,
+    "volcond": -0.007457,
+    "market": 0.0699,
+    "sample": "out"
+  },
+  {
+    "month": "2019-07",
+    "base": 0.007271,
+    "volcond": 0.007271,
+    "market": 0.0122,
+    "sample": "out"
+  },
+  {
+    "month": "2019-08",
+    "base": 0.028319,
+    "volcond": 0.028319,
+    "market": -0.0255,
+    "sample": "out"
+  },
+  {
+    "month": "2019-09",
+    "base": -0.01194,
+    "volcond": -0.006279,
+    "market": 0.0142,
+    "sample": "out"
+  },
+  {
+    "month": "2019-10",
+    "base": -0.003477,
+    "volcond": -0.003711,
+    "market": 0.0207,
+    "sample": "out"
+  },
+  {
+    "month": "2019-11",
+    "base": -0.001484,
+    "volcond": -0.001484,
+    "market": 0.0387,
+    "sample": "out"
+  },
+  {
+    "month": "2019-12",
+    "base": 0.006173,
+    "volcond": 0.006173,
+    "market": 0.0276,
+    "sample": "out"
+  },
+  {
+    "month": "2020-01",
+    "base": 0.003691,
+    "volcond": 0.003691,
+    "market": -0.0009,
+    "sample": "out"
+  },
+  {
+    "month": "2020-02",
+    "base": -0.012625,
+    "volcond": -0.012625,
+    "market": -0.0815,
+    "sample": "out"
+  },
+  {
+    "month": "2020-03",
+    "base": -0.006894,
+    "volcond": -0.003766,
+    "market": -0.1335,
+    "sample": "out"
+  },
+  {
+    "month": "2020-04",
+    "base": -0.000131,
+    "volcond": -6.6e-05,
+    "market": 0.1358,
+    "sample": "out"
+  },
+  {
+    "month": "2020-05",
+    "base": -0.007597,
+    "volcond": -0.003798,
+    "market": 0.0559,
+    "sample": "out"
+  },
+  {
+    "month": "2020-06",
+    "base": -0.00172,
+    "volcond": -0.00086,
+    "market": 0.0244,
+    "sample": "out"
+  },
+  {
+    "month": "2020-07",
+    "base": -0.001933,
+    "volcond": -0.000966,
+    "market": 0.0583,
+    "sample": "out"
+  },
+  {
+    "month": "2020-08",
+    "base": 0.000902,
+    "volcond": 0.000855,
+    "market": 0.0762,
+    "sample": "out"
+  },
+  {
+    "month": "2020-09",
+    "base": -0.006085,
+    "volcond": -0.006085,
+    "market": -0.0364,
+    "sample": "out"
+  },
+  {
+    "month": "2020-10",
+    "base": 0.001101,
+    "volcond": 0.000396,
+    "market": -0.0208,
+    "sample": "out"
+  },
+  {
+    "month": "2020-11",
+    "base": -0.001369,
+    "volcond": -0.001565,
+    "market": 0.1244,
+    "sample": "out"
+  },
+  {
+    "month": "2020-12",
+    "base": 0.010822,
+    "volcond": 0.010822,
+    "market": 0.0463,
+    "sample": "out"
+  },
+  {
+    "month": "2021-01",
+    "base": -0.006285,
+    "volcond": -0.006285,
+    "market": -0.0007,
+    "sample": "out"
+  },
+  {
+    "month": "2021-02",
+    "base": -0.00844,
+    "volcond": -0.00844,
+    "market": 0.0281,
+    "sample": "out"
+  },
+  {
+    "month": "2021-03",
+    "base": -0.004558,
+    "volcond": -0.004558,
+    "market": 0.0316,
+    "sample": "out"
+  },
+  {
+    "month": "2021-04",
+    "base": 0.016307,
+    "volcond": 0.016307,
+    "market": 0.0497,
+    "sample": "out"
+  },
+  {
+    "month": "2021-05",
+    "base": 0.011457,
+    "volcond": 0.011457,
+    "market": 0.0029,
+    "sample": "out"
+  },
+  {
+    "month": "2021-06",
+    "base": -0.001547,
+    "volcond": -0.001547,
+    "market": 0.0273,
+    "sample": "out"
+  },
+  {
+    "month": "2021-07",
+    "base": -0.001532,
+    "volcond": -0.001532,
+    "market": 0.0134,
+    "sample": "out"
+  },
+  {
+    "month": "2021-08",
+    "base": 0.003694,
+    "volcond": 0.003694,
+    "market": 0.0295,
+    "sample": "out"
+  },
+  {
+    "month": "2021-09",
+    "base": -0.002386,
+    "volcond": -0.002386,
+    "market": -0.044,
+    "sample": "out"
+  },
+  {
+    "month": "2021-10",
+    "base": 0.01326,
+    "volcond": 0.01326,
+    "market": 0.0663,
+    "sample": "out"
+  },
+  {
+    "month": "2021-11",
+    "base": -0.013362,
+    "volcond": -0.013362,
+    "market": -0.0158,
+    "sample": "out"
+  },
+  {
+    "month": "2021-12",
+    "base": 0.014552,
+    "volcond": 0.014552,
+    "market": 0.0324,
+    "sample": "out"
+  },
+  {
+    "month": "2022-01",
+    "base": 0.00094,
+    "volcond": 0.00094,
+    "market": -0.0615,
+    "sample": "out"
+  },
+  {
+    "month": "2022-02",
+    "base": 0.002893,
+    "volcond": 0.002893,
+    "market": -0.0228,
+    "sample": "out"
+  },
+  {
+    "month": "2022-03",
+    "base": 0.024988,
+    "volcond": 0.012236,
+    "market": 0.0308,
+    "sample": "out"
+  },
+  {
+    "month": "2022-04",
+    "base": 0.022285,
+    "volcond": 0.011143,
+    "market": -0.0941,
+    "sample": "out"
+  },
+  {
+    "month": "2022-05",
+    "base": -0.006043,
+    "volcond": -0.003022,
+    "market": -0.0033,
+    "sample": "out"
+  },
+  {
+    "month": "2022-06",
+    "base": 0.02282,
+    "volcond": 0.01141,
+    "market": -0.084,
+    "sample": "out"
+  },
+  {
+    "month": "2022-07",
+    "base": -0.018956,
+    "volcond": -0.009478,
+    "market": 0.0957,
+    "sample": "out"
+  },
+  {
+    "month": "2022-08",
+    "base": 0.024916,
+    "volcond": 0.024777,
+    "market": -0.0377,
+    "sample": "out"
+  },
+  {
+    "month": "2022-09",
+    "base": 0.036051,
+    "volcond": 0.036051,
+    "market": -0.0934,
+    "sample": "out"
+  },
+  {
+    "month": "2022-10",
+    "base": -0.000209,
+    "volcond": -0.000273,
+    "market": 0.0786,
+    "sample": "out"
+  },
+  {
+    "month": "2022-11",
+    "base": -0.037858,
+    "volcond": -0.018929,
+    "market": 0.0469,
+    "sample": "out"
+  },
+  {
+    "month": "2022-12",
+    "base": 0.00434,
+    "volcond": 0.00217,
+    "market": -0.0638,
+    "sample": "out"
+  },
+  {
+    "month": "2023-01",
+    "base": -0.024026,
+    "volcond": -0.024164,
+    "market": 0.066,
+    "sample": "out"
+  },
+  {
+    "month": "2023-02",
+    "base": 0.016109,
+    "volcond": 0.016109,
+    "market": -0.0257,
+    "sample": "out"
+  },
+  {
+    "month": "2023-03",
+    "base": -0.017696,
+    "volcond": -0.017696,
+    "market": 0.0249,
+    "sample": "out"
+  },
+  {
+    "month": "2023-04",
+    "base": -0.001443,
+    "volcond": -0.001443,
+    "market": 0.0063,
+    "sample": "out"
+  },
+  {
+    "month": "2023-05",
+    "base": 0.00942,
+    "volcond": 0.00942,
+    "market": 0.0033,
+    "sample": "out"
+  },
+  {
+    "month": "2023-06",
+    "base": -0.003196,
+    "volcond": -0.003196,
+    "market": 0.0646,
+    "sample": "out"
+  },
+  {
+    "month": "2023-07",
+    "base": 0.001633,
+    "volcond": 0.001633,
+    "market": 0.0321,
+    "sample": "out"
+  },
+  {
+    "month": "2023-08",
+    "base": -0.001793,
+    "volcond": -0.001793,
+    "market": -0.0236,
+    "sample": "out"
+  },
+  {
+    "month": "2023-09",
+    "base": -0.000924,
+    "volcond": -0.000924,
+    "market": -0.0523,
+    "sample": "out"
+  },
+  {
+    "month": "2023-10",
+    "base": 0.002925,
+    "volcond": 0.002925,
+    "market": -0.0315,
+    "sample": "out"
+  },
+  {
+    "month": "2023-11",
+    "base": 0.001205,
+    "volcond": 0.001205,
+    "market": 0.0888,
+    "sample": "out"
+  },
+  {
+    "month": "2023-12",
+    "base": -0.010853,
+    "volcond": -0.010853,
+    "market": 0.0485,
+    "sample": "out"
+  },
+  {
+    "month": "2024-01",
+    "base": -0.002072,
+    "volcond": -0.002072,
+    "market": 0.0073,
+    "sample": "out"
+  },
+  {
+    "month": "2024-02",
+    "base": 0.011298,
+    "volcond": 0.011298,
+    "market": 0.0507,
+    "sample": "out"
+  },
+  {
+    "month": "2024-03",
+    "base": 0.012417,
+    "volcond": 0.012417,
+    "market": 0.0284,
+    "sample": "out"
+  },
+  {
+    "month": "2024-04",
+    "base": 0.002712,
+    "volcond": 0.002712,
+    "market": -0.0465,
+    "sample": "out"
+  },
+  {
+    "month": "2024-05",
+    "base": -0.001149,
+    "volcond": -0.001149,
+    "market": 0.0432,
+    "sample": "out"
+  },
+  {
+    "month": "2024-06",
+    "base": 0.001775,
+    "volcond": 0.001775,
+    "market": 0.028,
+    "sample": "out"
+  },
+  {
+    "month": "2024-07",
+    "base": -0.0096,
+    "volcond": -0.0096,
+    "market": 0.0122,
+    "sample": "out"
+  },
+  {
+    "month": "2024-08",
+    "base": -0.002602,
+    "volcond": -0.002602,
+    "market": 0.0161,
+    "sample": "out"
+  },
+  {
+    "month": "2024-09",
+    "base": 0.006849,
+    "volcond": 0.006849,
+    "market": 0.0173,
+    "sample": "out"
+  },
+  {
+    "month": "2024-10",
+    "base": -0.026501,
+    "volcond": -0.026501,
+    "market": -0.01,
+    "sample": "out"
+  },
+  {
+    "month": "2024-11",
+    "base": 0.008116,
+    "volcond": 0.008116,
+    "market": 0.0649,
+    "sample": "out"
+  },
+  {
+    "month": "2024-12",
+    "base": -0.009193,
+    "volcond": -0.009193,
+    "market": -0.0316,
+    "sample": "out"
+  },
+  {
+    "month": "2025-01",
+    "base": 0.001101,
+    "volcond": 0.001101,
+    "market": 0.028,
+    "sample": "out"
+  },
+  {
+    "month": "2025-02",
+    "base": -0.00813,
+    "volcond": -0.00813,
+    "market": -0.0243,
+    "sample": "out"
+  },
+  {
+    "month": "2025-03",
+    "base": -0.007523,
+    "volcond": -0.007523,
+    "market": -0.0639,
+    "sample": "out"
+  },
+  {
+    "month": "2025-04",
+    "base": -0.003835,
+    "volcond": -0.002153,
+    "market": -0.0084,
+    "sample": "out"
+  },
+  {
+    "month": "2025-05",
+    "base": -0.000702,
+    "volcond": -0.000351,
+    "market": 0.0606,
+    "sample": "out"
+  },
+  {
+    "month": "2025-06",
+    "base": 0.010045,
+    "volcond": 0.009872,
+    "market": 0.0486,
+    "sample": "out"
+  },
+  {
+    "month": "2025-07",
+    "base": -0.010289,
+    "volcond": -0.010289,
+    "market": 0.0198,
+    "sample": "out"
+  },
+  {
+    "month": "2025-08",
+    "base": 0.005248,
+    "volcond": 0.005248,
+    "market": 0.0184,
+    "sample": "out"
+  },
+  {
+    "month": "2025-09",
+    "base": 0.009157,
+    "volcond": 0.009157,
+    "market": 0.0339,
+    "sample": "out"
+  },
+  {
+    "month": "2025-10",
+    "base": 0.00388,
+    "volcond": 0.00388,
+    "market": 0.0196,
+    "sample": "out"
+  },
+  {
+    "month": "2025-11",
+    "base": 0.004318,
+    "volcond": 0.004318,
+    "market": -0.0013,
+    "sample": "out"
+  },
+  {
+    "month": "2025-12",
+    "base": 0.005604,
+    "volcond": 0.005604,
+    "market": -0.0036,
+    "sample": "out"
+  },
+  {
+    "month": "2026-01",
+    "base": 0.013534,
+    "volcond": 0.013534,
+    "market": 0.0103,
+    "sample": "out"
+  },
+  {
+    "month": "2026-02",
+    "base": 0.009701,
+    "volcond": 0.009701,
+    "market": -0.0118,
+    "sample": "out"
+  },
+  {
+    "month": "2026-03",
+    "base": -0.027666,
+    "volcond": -0.027666,
+    "market": -0.0518,
+    "sample": "out"
+  },
+  {
+    "month": "2026-04",
+    "base": 0.01751,
+    "volcond": 0.01751,
+    "market": 0.0995,
+    "sample": "out"
+  },
+  {
+    "month": "2026-05",
+    "base": 0.003413,
+    "volcond": 0.003413,
+    "market": 0.0491,
+    "sample": "out"
+  },
+  {
+    "month": "2026-06",
+    "base": -0.00027,
+    "volcond": -0.00027,
+    "market": -0.0107,
+    "sample": "out"
+  },
+  {
+    "month": "2026-07",
+    "base": -0.003666,
+    "volcond": -0.003666,
+    "market": -0.0061,
+    "sample": "out"
+  },
+  {
+    "month": "2026-08",
+    "base": 0.007822,
+    "volcond": 0.007822,
+    "market": 0.0256,
+    "sample": "out"
+  },
+  {
+    "month": "2026-09",
+    "base": 0.009626,
+    "volcond": 0.009626,
+    "market": -0.0107,
+    "sample": "out"
+  }
+]

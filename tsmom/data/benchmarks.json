@@ -1,0 +1,280 @@
+{
+  "bench": [
+    {
+      "sample": "in",
+      "portfolio": "Strategy (net)",
+      "months": 149,
+      "ann_mean": 0.034482,
+      "ann_vol": 0.04382,
+      "sharpe": 0.786912,
+      "nw_tstat_mean": 2.778306,
+      "max_drawdown": 0.062594,
+      "corr_with_strategy": 1.0
+    },
+    {
+      "sample": "in",
+      "portfolio": "US stocks",
+      "months": 149,
+      "ann_mean": 0.080682,
+      "ann_vol": 0.143577,
+      "sharpe": 0.561941,
+      "nw_tstat_mean": 1.705347,
+      "max_drawdown": 0.514249,
+      "corr_with_strategy": 0.079872
+    },
+    {
+      "sample": "in",
+      "portfolio": "60/40 stocks/bonds",
+      "months": 149,
+      "ann_mean": 0.065425,
+      "ann_vol": 0.082758,
+      "sharpe": 0.790553,
+      "nw_tstat_mean": 2.540091,
+      "max_drawdown": 0.305846,
+      "corr_with_strategy": 0.143456
+    },
+    {
+      "sample": "in",
+      "portfolio": "Always long, same sizing",
+      "months": 149,
+      "ann_mean": 0.038712,
+      "ann_vol": 0.049944,
+      "sharpe": 0.775124,
+      "nw_tstat_mean": 2.59473,
+      "max_drawdown": 0.098877,
+      "corr_with_strategy": 0.468316
+    },
+    {
+      "sample": "in",
+      "portfolio": "Long-only trend",
+      "months": 149,
+      "ann_mean": 0.036685,
+      "ann_vol": 0.040197,
+      "sharpe": 0.91263,
+      "nw_tstat_mean": 3.428041,
+      "max_drawdown": 0.04333,
+      "corr_with_strategy": 0.836026
+    },
+    {
+      "sample": "out",
+      "portfolio": "Strategy (net)",
+      "months": 129,
+      "ann_mean": 0.005856,
+      "ann_vol": 0.041737,
+      "sharpe": 0.140309,
+      "nw_tstat_mean": 0.492265,
+      "max_drawdown": 0.087822,
+      "corr_with_strategy": 1.0
+    },
+    {
+      "sample": "out",
+      "portfolio": "US stocks",
+      "months": 129,
+      "ann_mean": 0.129228,
+      "ann_vol": 0.156317,
+      "sharpe": 0.826704,
+      "nw_tstat_mean": 3.389122,
+      "max_drawdown": 0.252605,
+      "corr_with_strategy": -0.092323
+    },
+    {
+      "sample": "out",
+      "portfolio": "60/40 stocks/bonds",
+      "months": 129,
+      "ann_mean": 0.07254,
+      "ann_vol": 0.100688,
+      "sharpe": 0.720446,
+      "nw_tstat_mean": 2.881621,
+      "max_drawdown": 0.215169,
+      "corr_with_strategy": -0.137581
+    },
+    {
+      "sample": "out",
+      "portfolio": "Always long, same sizing",
+      "months": 129,
+      "ann_mean": 0.015918,
+      "ann_vol": 0.05791,
+      "sharpe": 0.274882,
+      "nw_tstat_mean": 0.950156,
+      "max_drawdown": 0.149504,
+      "corr_with_strategy": -0.027098
+    },
+    {
+      "sample": "out",
+      "portfolio": "Long-only trend",
+      "months": 129,
+      "ann_mean": 0.011018,
+      "ann_vol": 0.03523,
+      "sharpe": 0.312756,
+      "nw_tstat_mean": 1.14867,
+      "max_drawdown": 0.065565,
+      "corr_with_strategy": 0.570085
+    }
+  ],
+  "overlay": [
+    {
+      "sample": "in",
+      "overlay_weight": 0.0,
+      "scale_k": 1.888621,
+      "headline": false,
+      "months": 149,
+      "ann_mean": 0.065425,
+      "ann_vol": 0.082758,
+      "sharpe": 0.790553,
+      "nw_tstat_mean": 2.540091,
+      "max_drawdown": 0.305846,
+      "delta_sharpe_vs_6040": 0.0,
+      "delta_ci_low": null,
+      "delta_ci_high": null,
+      "p_one_sided": null
+    },
+    {
+      "sample": "in",
+      "overlay_weight": 0.25,
+      "scale_k": 1.888621,
+      "headline": true,
+      "months": 149,
+      "ann_mean": 0.06535,
+      "ann_vol": 0.068184,
+      "sharpe": 0.958431,
+      "nw_tstat_mean": 3.289144,
+      "max_drawdown": 0.208035,
+      "delta_sharpe_vs_6040": 0.167878,
+      "delta_ci_low": -0.066169,
+      "delta_ci_high": 0.326599,
+      "p_one_sided": 0.0858
+    },
+    {
+      "sample": "out",
+      "overlay_weight": 0.0,
+      "scale_k": 1.888621,
+      "headline": false,
+      "months": 129,
+      "ann_mean": 0.07254,
+      "ann_vol": 0.100688,
+      "sharpe": 0.720446,
+      "nw_tstat_mean": 2.881621,
+      "max_drawdown": 0.215169,
+      "delta_sharpe_vs_6040": 0.0,
+      "delta_ci_low": null,
+      "delta_ci_high": null,
+      "p_one_sided": null
+    },
+    {
+      "sample": "out",
+      "overlay_weight": 0.25,
+      "scale_k": 1.888621,
+      "headline": true,
+      "months": 129,
+      "ann_mean": 0.05717,
+      "ann_vol": 0.075376,
+      "sharpe": 0.758468,
+      "nw_tstat_mean": 3.109397,
+      "max_drawdown": 0.117662,
+      "delta_sharpe_vs_6040": 0.038021,
+      "delta_ci_low": -0.139092,
+      "delta_ci_high": 0.19425,
+      "p_one_sided": 0.3681
+    }
+  ],
+  "breadth": [
+    {
+      "period": "2009-2015",
+      "scope": "all",
+      "etfs": 27,
+      "avg_pairwise_corr": 0.282489,
+      "effective_n": 3.830317
+    },
+    {
+      "period": "2009-2015",
+      "scope": "commodity",
+      "etfs": 5,
+      "avg_pairwise_corr": 0.529733,
+      "effective_n": 2.195005
+    },
+    {
+      "period": "2009-2015",
+      "scope": "credit",
+      "etfs": 4,
+      "avg_pairwise_corr": 0.499948,
+      "effective_n": 2.108893
+    },
+    {
+      "period": "2009-2015",
+      "scope": "currency",
+      "etfs": 3,
+      "avg_pairwise_corr": -0.378416,
+      "effective_n": 1.781534
+    },
+    {
+      "period": "2009-2015",
+      "scope": "equity",
+      "etfs": 8,
+      "avg_pairwise_corr": 0.75759,
+      "effective_n": 1.563599
+    },
+    {
+      "period": "2009-2015",
+      "scope": "govt_bond",
+      "etfs": 5,
+      "avg_pairwise_corr": 0.560559,
+      "effective_n": 1.974498
+    },
+    {
+      "period": "2009-2015",
+      "scope": "real_estate",
+      "etfs": 2,
+      "avg_pairwise_corr": 0.764263,
+      "effective_n": 1.262548
+    },
+    {
+      "period": "2016-2026",
+      "scope": "all",
+      "etfs": 27,
+      "avg_pairwise_corr": 0.349103,
+      "effective_n": 3.601191
+    },
+    {
+      "period": "2016-2026",
+      "scope": "commodity",
+      "etfs": 5,
+      "avg_pairwise_corr": 0.298706,
+      "effective_n": 2.87287
+    },
+    {
+      "period": "2016-2026",
+      "scope": "credit",
+      "etfs": 4,
+      "avg_pairwise_corr": 0.746439,
+      "effective_n": 1.471994
+    },
+    {
+      "period": "2016-2026",
+      "scope": "currency",
+      "etfs": 3,
+      "avg_pairwise_corr": -0.362808,
+      "effective_n": 1.403152
+    },
+    {
+      "period": "2016-2026",
+      "scope": "equity",
+      "etfs": 8,
+      "avg_pairwise_corr": 0.671782,
+      "effective_n": 1.81958
+    },
+    {
+      "period": "2016-2026",
+      "scope": "govt_bond",
+      "etfs": 5,
+      "avg_pairwise_corr": 0.788397,
+      "effective_n": 1.418142
+    },
+    {
+      "period": "2016-2026",
+      "scope": "real_estate",
+      "etfs": 2,
+      "avg_pairwise_corr": 0.822364,
+      "effective_n": 1.193116
+    }
+  ]
+}

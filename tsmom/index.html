@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Does trend-following still work? A single out-of-sample test on 27 ETFs</title>
+<link rel="icon" href="data:,">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<main class="wrap">
+  <p><a href="../index.html#/projects">← All projects</a></p>
+
+  <!-- 4.1 Hero -->
+  <header class="hero">
+    <h1>Does trend-following still work? A single out-of-sample test on 27 ETFs</h1>
+    <p class="lede">A replication and stress test of cross-asset time-series momentum (Moskowitz, Ooi and Pedersen 2012).</p>
+
+    <div class="tiles">
+      <div class="tile">
+        <div class="tile-label">In-sample Sharpe (2003–2015)</div>
+        <div class="tile-value" id="tile-in-sharpe"></div>
+      </div>
+      <div class="tile">
+        <div class="tile-label">Out-of-sample Sharpe (2016–2026)</div>
+        <div class="tile-value" id="tile-out-sharpe"></div>
+      </div>
+      <div class="tile">
+        <div class="tile-label">Idea fixed in advance</div>
+        <div class="tile-value" id="tile-volcond-p"></div>
+        <div class="tile-note">not supported</div>
+      </div>
+    </div>
+
+    <p>The strategy looked significant in-sample. On ten years of data it was never shaped around, its edge was not statistically distinguishable from zero.</p>
+
+    <figure class="chart">
+      <div id="chart1" class="plot" data-fallback="img/fig1_cumulative.png" data-alt="Cumulative net excess return of the baseline strategy, 2003 to 2026, with the out-of-sample period shaded."></div>
+      <div class="chart-controls">
+        <button id="volcond-toggle" type="button" aria-pressed="false">Show half-size variant</button>
+      </div>
+      <figcaption>Growth of $1 in the strategy's net excess return. The shaded period was locked until a single final test.</figcaption>
+      <noscript><img src="img/fig1_cumulative.png" alt="Cumulative net excess return of the baseline strategy, 2003 to 2026, with the out-of-sample period shaded."></noscript>
+    </figure>
+  </header>
+
+  <!-- 4.2 The question -->
+  <section>
+    <h2>The question</h2>
+    <p>Time-series momentum is the tendency of an asset's own past return to predict its next return: what has risen over the past year tends to keep rising for a while. It is the basis of trend-following funds. I asked whether a simple version, the one in Moskowitz, Ooi and Pedersen (2012), earns a positive risk-adjusted return on liquid ETFs across six asset classes after trading costs, out of sample, and how it behaves in crises.</p>
+  </section>
+
+  <!-- 4.3 How the strategy works -->
+  <section id="how">
+    <h2>How the strategy works</h2>
+    <p class="note">Five steps, repeated every month-end. Click a step, or use the arrow keys, to see how it works.</p>
+
+    <div class="pipeline" data-pipeline>
+      <ol class="pipe-nav" role="tablist" aria-label="Strategy steps">
+        <li><button type="button" role="tab" id="tab-1" aria-controls="step-1"><span class="dot">1</span><span class="lbl">Prices</span></button></li>
+        <li><button type="button" role="tab" id="tab-2" aria-controls="step-2"><span class="dot">2</span><span class="lbl">Signal</span></button></li>
+        <li><button type="button" role="tab" id="tab-3" aria-controls="step-3"><span class="dot">3</span><span class="lbl">Sizing</span></button></li>
+        <li><button type="button" role="tab" id="tab-4" aria-controls="step-4"><span class="dot">4</span><span class="lbl">Portfolio</span></button></li>
+        <li><button type="button" role="tab" id="tab-5" aria-controls="step-5"><span class="dot">5</span><span class="lbl">Backtest</span></button></li>
+      </ol>
+
+      <div class="pipe-panels">
+
+        <article class="pipe-panel" id="step-1" role="tabpanel" aria-labelledby="tab-1">
+          <h3>1 · Prices</h3>
+          <p class="lead">Daily prices for 27 ETFs that cover the main asset classes, 2003–2026, stored in a SQLite database.</p>
+          <div class="pipe-body">
+            <div class="pipe-text">
+              <p>Prices come from Yahoo Finance and are frozen in a snapshot, so every result can be reproduced. The risk-free rate and the factor returns come from the Kenneth French data library. SQL checks flag stale prices, missing days and suspicious jumps before anything is calculated.</p>
+            </div>
+            <figure class="pipe-viz" aria-label="Number of ETFs per asset class">
+              <div class="bars">
+                <div class="bar-row"><span>Equities</span><span class="track"><span style="width:100%"></span></span><b>8</b></div>
+                <div class="bar-row"><span>Government bonds</span><span class="track"><span style="width:62.5%"></span></span><b>5</b></div>
+                <div class="bar-row"><span>Commodities</span><span class="track"><span style="width:62.5%"></span></span><b>5</b></div>
+                <div class="bar-row"><span>Credit</span><span class="track"><span style="width:50%"></span></span><b>4</b></div>
+                <div class="bar-row"><span>Currencies</span><span class="track"><span style="width:37.5%"></span></span><b>3</b></div>
+                <div class="bar-row"><span>Real estate</span><span class="track"><span style="width:25%"></span></span><b>2</b></div>
+              </div>
+              <figcaption>ETFs per asset class</figcaption>
+            </figure>
+          </div>
+          <ul class="facts"><li><b>27</b> ETFs</li><li><b>6</b> asset classes</li><li>daily prices</li></ul>
+        </article>
+
+        <article class="pipe-panel" id="step-2" role="tabpanel" aria-labelledby="tab-2">
+          <h3>2 · Signal</h3>
+          <p class="lead">Long if the ETF's past 12-month excess return is positive, short if it is negative.</p>
+          <div class="pipe-body">
+            <div class="pipe-text">
+              <p>Excess return means the return above the risk-free rate. At each month-end the 12 monthly excess returns are compounded, and only the sign of the result matters: up trend, go long; down trend, go short.</p>
+              <pre class="formula">signal = sign( (1+x₁)(1+x₂)…(1+x₁₂) − 1 )
+x = monthly return − risk-free rate</pre>
+            </div>
+            <figure class="pipe-viz" aria-label="Schematic of a rising and a falling price over 12 months">
+              <div class="duo">
+                <div>
+                  <svg viewBox="0 0 120 64" role="img" aria-label="Rising price"><line x1="2" y1="60" x2="118" y2="60" class="ax"/><polyline points="4,50 18,46 30,52 44,40 58,42 72,30 86,32 100,20 116,14" class="ln"/></svg>
+                  <div class="sig"><b>▲ Long</b><span>12-month return above zero</span></div>
+                </div>
+                <div>
+                  <svg viewBox="0 0 120 64" role="img" aria-label="Falling price"><line x1="2" y1="60" x2="118" y2="60" class="ax"/><polyline points="4,14 18,20 30,16 44,28 58,24 72,36 86,34 100,46 116,52" class="ln"/></svg>
+                  <div class="sig"><b>▼ Short</b><span>12-month return below zero</span></div>
+                </div>
+              </div>
+              <figcaption>Schematic, not real data</figcaption>
+            </figure>
+          </div>
+          <ul class="facts"><li><b>12</b> month lookback</li><li>+1 long / −1 short</li><li>decided at month-end</li></ul>
+        </article>
+
+        <article class="pipe-panel" id="step-3" role="tabpanel" aria-labelledby="tab-3">
+          <h3>3 · Sizing</h3>
+          <p class="lead">Calmer assets get larger positions, so every ETF carries a similar amount of risk.</p>
+          <div class="pipe-body">
+            <div class="pipe-text">
+              <p>A government bond fund barely moves, an oil fund swings wildly. Equal dollar amounts would let the wild one dominate. So each position is scaled by 10% divided by the ETF's recent volatility, and capped at 2× so that no ETF is leveraged too much.</p>
+              <pre class="formula">position = clip(signal × 10% ÷ vol, −2, +2)</pre>
+              <p class="small">Volatility is an exponentially weighted estimate with a centre of mass of 60 days. It only uses data up to the day before, so it never sees the day it is applied to.</p>
+            </div>
+            <figure class="pipe-viz" aria-label="Position size for a calm and a volatile ETF">
+              <div class="size">
+                <div class="size-row">
+                  <div class="size-head"><span><b>IEF</b> · calm, volatility ≈ 7%</span><b>1.5×</b></div>
+                  <div class="track cap"><span style="width:75%"></span></div>
+                </div>
+                <div class="size-row">
+                  <div class="size-head"><span><b>SLV</b> · wild, volatility ≈ 31%</span><b>0.32×</b></div>
+                  <div class="track cap"><span style="width:16%"></span></div>
+                </div>
+                <div class="capline"><span>cap 2×</span></div>
+              </div>
+              <figcaption>Examples: median in-sample volatility, long position</figcaption>
+            </figure>
+          </div>
+          <ul class="facts"><li><b>10%</b> risk target per ETF</li><li><b>±2×</b> cap</li><li><b>60</b> day centre of mass</li></ul>
+        </article>
+
+        <article class="pipe-panel" id="step-4" role="tabpanel" aria-labelledby="tab-4">
+          <h3>4 · Portfolio</h3>
+          <p class="lead">Every ETF with a position gets an equal share of the portfolio, rebalanced monthly.</p>
+          <div class="pipe-body">
+            <div class="pipe-text">
+              <p>The portfolio averages across all ETFs that have enough history for a signal. It starts with 10 ETFs in 2003, as the first funds qualify, and holds all 27 from 2009 onward. The mix of unrelated assets is what keeps the whole portfolio calmer than any single ETF.</p>
+              <pre class="formula">weight = position ÷ N
+N = number of ETFs with a position</pre>
+            </div>
+            <figure class="pipe-viz" aria-label="Twenty-seven equal squares, one per ETF">
+              <div class="squares" aria-hidden="true"></div>
+              <figcaption>Each square is one ETF, each with an equal 1/N share</figcaption>
+            </figure>
+          </div>
+          <ul class="facts"><li><b>1/N</b> equal weight</li><li><b>10 → 27</b> ETFs, 2003 → 2009</li><li>monthly rebalance</li></ul>
+        </article>
+
+        <article class="pipe-panel" id="step-5" role="tabpanel" aria-labelledby="tab-5">
+          <h3>5 · Backtest</h3>
+          <p class="lead">Positions decided at month-end earn the next month's return, minus trading costs.</p>
+          <div class="pipe-body">
+            <div class="pipe-text">
+              <p>The one-month gap is what prevents look-ahead: January's position is decided with prices up to January 31 and earns only February's return. Trading is charged at 5 basis points (0.05%) of everything bought or sold, and costs from 0 to 25 basis points are tested.</p>
+              <pre class="formula">gross(t+1) = Σ weight(t) × excess return(t+1)
+net(t+1)   = gross(t+1) − 5 bp × turnover</pre>
+            </div>
+            <figure class="pipe-viz" aria-label="Timeline: decide at month-end, earn next month, pay costs">
+              <ol class="timeline">
+                <li><b>Month-end</b><span>decide the positions using data up to today</span></li>
+                <li><b>Next month</b><span>earn that month's return</span></li>
+                <li><b>Cost</b><span>pay 5 bp on whatever was traded</span></li>
+              </ol>
+              <figcaption>One rebalance cycle</figcaption>
+            </figure>
+          </div>
+          <ul class="facts"><li><b>1</b> month lag</li><li><b>5 bp</b> per unit traded</li><li><b>0–25 bp</b> tested</li></ul>
+        </article>
+
+      </div>
+
+      <div class="pipe-controls">
+        <button type="button" class="pipe-btn" data-dir="-1">← Previous</button>
+        <button type="button" class="pipe-btn" data-dir="1">Next →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4.4 How I kept it honest -->
+  <section>
+    <h2>How I kept it honest</h2>
+    <p>Most impressive backtests are wrong in one of a few ways. These are the guards I built, and how each one is tested.</p>
+    <div class="cards">
+      <div class="card">
+        <h3>No look-ahead.</h3>
+        <p>A test rewrites every price after a date and checks that all earlier signals, positions and returns are bit-identical.</p>
+      </div>
+      <div class="card">
+        <h3>Known answers.</h3>
+        <p>On random prices the strategy earns nothing (Sharpe ≈ 0 over 300 simulations); on prices with built-in trends it clearly profits. If either failed, the code would be wrong.</p>
+      </div>
+      <div class="card">
+        <h3>One look at the future.</h3>
+        <p>2016–2026 was locked in code and opened once, with a configuration fixed in advance from the original paper.</p>
+      </div>
+      <div class="card">
+        <h3>Rules fixed in advance.</h3>
+        <p>My one new idea was written down with its test and pass/fail rule before the final run.</p>
+      </div>
+      <div class="card">
+        <h3>Traceable numbers.</h3>
+        <p>Every backtest is logged with its configuration and code version; every number here comes from those logs.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4.5 In-sample -->
+  <section>
+    <h2>In-sample: it looked good</h2>
+    <p>From 2003 to 2015 the strategy earned <span id="in-ann-mean"></span> a year with <span id="in-ann-vol"></span> volatility: a Sharpe ratio of <span id="in-sharpe"></span> (t = <span id="in-nw-t"></span>, 95% interval <span id="in-ci-low"></span> to <span id="in-ci-high"></span>). It was essentially unrelated to the stock market (beta <span id="in-beta"></span>).</p>
+
+    <figure class="chart">
+      <div id="chart2" class="plot tall" data-fallback="img/fig4_sensitivity_heatmap.png" data-alt="Heatmap of net Sharpe ratio by lookback and holding period, in-sample, with the baseline cell outlined."></div>
+      <figcaption>All 18 variants were profitable in-sample; the baseline was chosen in advance, not picked as the best.</figcaption>
+      <noscript><img src="img/fig4_sensitivity_heatmap.png" alt="Heatmap of net Sharpe ratio by lookback and holding period, in-sample, with the baseline cell outlined."></noscript>
+    </figure>
+
+    <p>Corrected for having tried 18 variants, the deflated Sharpe ratio was <span id="dsr"></span>, just under the usual 0.95 bar: strong evidence, but not overwhelming. The out-of-sample test was still to come.</p>
+
+    <details>
+      <summary>Costs</summary>
+      <table id="costs-table">
+        <thead><tr><th scope="col">Cost (bp per unit traded)</th><th scope="col" class="num">Net Sharpe</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </details>
+  </section>
+
+  <!-- 4.6 The test -->
+  <section>
+    <h2>The test: it didn't hold</h2>
+    <table id="compare-table">
+      <thead>
+        <tr>
+          <th scope="col"></th>
+          <th scope="col" class="num accent-in">In-sample 2003–2015</th>
+          <th scope="col" class="num accent-out">Out-of-sample 2016–2026</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+    <figure class="chart">
+      <div id="chart3" class="plot"></div>
+      <figcaption>Net return by calendar year.</figcaption>
+    </figure>
+
+    <p>Out of sample the Sharpe ratio fell to <span id="out-sharpe"></span> (t = <span id="out-nw-t"></span>), not distinguishable from zero. It was a flat decade rather than a collapse: losing years alternated with gains, and 2022, when interest rates and inflation rose, was the best out-of-sample year. The low correlation with stocks held; the return did not. With about 11 years of data, a modest true edge can't be ruled out either; the supportable summary is 'no significant edge'.</p>
+  </section>
+
+  <!-- 4.7 Idea fixed in advance -->
+  <section>
+    <h2>My idea, fixed in advance</h2>
+    <div class="callout">
+      <p><strong>Hypothesis:</strong> halving every position in months that follow a high-volatility month raises the out-of-sample Sharpe ratio.</p>
+      <p><strong>Rule fixed in advance:</strong> pass if the improvement is positive with p &lt; 0.05 (paired block bootstrap).</p>
+      <p><strong>Result:</strong> Sharpe <span id="volcond-b"></span> → <span id="volcond-a"></span> (<span id="volcond-delta"></span>), p = <span id="volcond-p"></span>. <span class="badge">Not supported</span></p>
+      <p>The direction was consistent: higher Sharpe and smaller drawdowns both in-sample and out of sample. But it missed the bar I set before looking, so I report it as a null result.</p>
+    </div>
+  </section>
+
+  <!-- 4.8 When it works -->
+  <section>
+    <h2>When it works, and when it fails</h2>
+
+    <figure class="chart">
+      <div id="chart4" class="plot" data-fallback="img/fig7_vs_market.png" data-alt="Scatter of monthly strategy net return against the US stock market excess return, in-sample and out-of-sample months."></div>
+      <figcaption>Each month: strategy vs stock market.</figcaption>
+      <noscript><img src="img/fig7_vs_market.png" alt="Scatter of monthly strategy net return against the US stock market excess return, in-sample and out-of-sample months."></noscript>
+    </figure>
+
+    <p><strong>Slow crises help, sudden ones hurt.</strong> In 2008 the market fell over months, trends had time to form, and every crash month was positive for the strategy. The gradual decline of 2022 gave its best out-of-sample year. In the sudden falls of late 2018 and early 2020, which came after calm rises, the 12-month signal was still long and the strategy lost.</p>
+
+    <figure class="chart">
+      <div id="chart5" class="plot" data-fallback="img/fig6_regimes.png" data-alt="Net Sharpe ratio by market regime: high-volatility vs calm months, in-sample and out-of-sample."></div>
+      <figcaption>Losses concentrate in high-volatility months, in both periods.</figcaption>
+      <noscript><img src="img/fig6_regimes.png" alt="Net Sharpe ratio by market regime: high-volatility vs calm months, in-sample and out-of-sample."></noscript>
+    </figure>
+
+    <details id="contrib-details">
+      <summary>Where the returns came from</summary>
+      <div id="chart6" class="plot tall" data-fallback="img/fig5_asset_class_contributions.png" data-alt="Contribution to return by asset class, in-sample versus out-of-sample."></div>
+      <noscript><img src="img/fig5_asset_class_contributions.png" alt="Contribution to return by asset class, in-sample versus out-of-sample."></noscript>
+    </details>
+  </section>
+
+  <!-- Benchmarks -->
+  <section id="benchmarks">
+    <h2>Does the trend signal add anything?</h2>
+    <p>In-sample, a passive portfolio with the same ETFs and the same risk sizing, but <em>always long</em>, scored the same Sharpe ratio as the strategy (<span id="bm-al-in"></span> against <span id="bm-st-in"></span>), so the trend signal did not beat passive exposure to the same assets. What it did add was protection: its worst drawdown was <span id="bm-dd-st-in"></span> against <span id="bm-dd-al-in"></span> in-sample and <span id="bm-dd-st-out"></span> against <span id="bm-dd-al-out"></span> out of sample, and its returns are unrelated to stocks (correlation <span id="bm-corr-in"></span> and <span id="bm-corr-out"></span>).</p>
+
+    <figure class="chart">
+      <div id="chart7" class="plot" data-fallback="img/fig9_benchmarks.png" data-alt="Net Sharpe ratio of the strategy and four passive alternatives, in-sample and out-of-sample."></div>
+      <figcaption>Net Sharpe ratio of the strategy and four alternatives.</figcaption>
+      <noscript><img src="img/fig9_benchmarks.png" alt="Net Sharpe ratio of the strategy and four passive alternatives, in-sample and out-of-sample."></noscript>
+    </figure>
+
+    <p>Added to a 60/40 stock-bond portfolio as a 25% overlay, it cut the worst drawdown from <span id="ov-dd0-in"></span> to <span id="ov-dd1-in"></span> in-sample and from <span id="ov-dd0-out"></span> to <span id="ov-dd1-out"></span> out of sample. The Sharpe gain (<span id="ov-d-in"></span> and <span id="ov-d-out"></span>) was not statistically significant: a risk reducer, not a return booster.</p>
+  </section>
+
+  <!-- Futures -->
+  <section id="futures">
+    <h2>A second look: futures</h2>
+    <p>To check the result is not an ETF quirk, I ran the same rules, unchanged, on <span id="fu-n"></span> futures contracts from 2001. Free futures data is messy (a negative oil price, one-day price spikes, and unadjusted jumps whenever the contract rolls), so the cleaning and roll detection are part of the project. The pass rule was fixed in advance: net Sharpe above zero with a t-statistic above 2.</p>
+
+    <div class="tiles">
+      <div class="tile">
+        <div class="tile-label">Net Sharpe, 2001–2026</div>
+        <div class="tile-value" id="fu-sharpe"></div>
+      </div>
+      <div class="tile">
+        <div class="tile-label">t-statistic (bar: 2)</div>
+        <div class="tile-value" id="fu-t"></div>
+      </div>
+      <div class="tile">
+        <div class="tile-label">Sharpe, 2016–2026</div>
+        <div class="tile-value" id="fu-p3"></div>
+        <div class="tile-note" id="fu-p3-t"></div>
+      </div>
+    </div>
+
+    <p>It passed, barely, and showed a similar pattern to the ETFs: stronger before 2016, weaker since. Its returns are correlated <span id="fu-corr"></span> with the ETF strategy, so this is a second look rather than independent proof.</p>
+
+    <figure class="chart">
+      <div id="chart8" class="plot" data-fallback="img/fig10_futures.png" data-alt="Growth of one dollar for the ETF strategy and the same strategy on futures."></div>
+      <figcaption>Growth of $1: the ETF baseline and the same rules on futures.</figcaption>
+      <noscript><img src="img/fig10_futures.png" alt="Growth of one dollar for the ETF strategy and the same strategy on futures."></noscript>
+    </figure>
+  </section>
+
+  <!-- 4.10 Limitations -->
+  <section>
+    <h2>Limitations and next steps</h2>
+    <ul class="tight">
+      <li>About 12 years in-sample and 11 out of sample, so modest effects are hard to detect.</li>
+      <li>Little breadth: the 27 ETFs behave like only about <span id="lim-effn"></span> independent bets.</li>
+      <li>Flat trading costs, no short-borrow fees; free, provider-adjusted data. For futures, rolls are inferred from volume, not contract-level data.</li>
+    </ul>
+    <p>Next steps: machine-learning forecasts of volatility; contract-level futures data; a longer history.</p>
+  </section>
+
+  <!-- 4.11 Footer -->
+  <footer>
+    <p>Built with Python, pandas, statsmodels, SQLite. Code: <a href="https://github.com/arfazeli/q_tsmom" target="_blank" rel="noopener">github.com/arfazeli/q_tsmom</a>.</p>
+    <details>
+      <summary>Methods</summary>
+      <p>Lo (2002) Sharpe standard errors, Newey–West t-statistics, Fama–French five factors + momentum regressions, stationary block bootstrap (Politis and Romano 1994), probabilistic and deflated Sharpe ratios (Bailey and López de Prado 2012, 2014).</p>
+      <p>References: Moskowitz, Ooi and Pedersen (2012); Hurst, Ooi and Pedersen (2017); Daniel and Moskowitz (2016).</p>
+    </details>
+  </footer>
+
+</main>
+
+<script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+<script src="assets/app.js"></script>
+<script src="assets/steps.js"></script>
+</body>
+</html>

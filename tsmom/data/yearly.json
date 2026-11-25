@@ -1,0 +1,122 @@
+[
+  {
+    "year": 2003,
+    "base": 0.074781,
+    "sample": "in"
+  },
+  {
+    "year": 2004,
+    "base": 0.076703,
+    "sample": "in"
+  },
+  {
+    "year": 2005,
+    "base": 0.009974,
+    "sample": "in"
+  },
+  {
+    "year": 2006,
+    "base": 0.062578,
+    "sample": "in"
+  },
+  {
+    "year": 2007,
+    "base": 0.018005,
+    "sample": "in"
+  },
+  {
+    "year": 2008,
+    "base": 0.064594,
+    "sample": "in"
+  },
+  {
+    "year": 2009,
+    "base": -0.027325,
+    "sample": "in"
+  },
+  {
+    "year": 2010,
+    "base": 0.011894,
+    "sample": "in"
+  },
+  {
+    "year": 2011,
+    "base": 0.006745,
+    "sample": "in"
+  },
+  {
+    "year": 2012,
+    "base": 0.027117,
+    "sample": "in"
+  },
+  {
+    "year": 2013,
+    "base": 0.054397,
+    "sample": "in"
+  },
+  {
+    "year": 2014,
+    "base": 0.010352,
+    "sample": "in"
+  },
+  {
+    "year": 2015,
+    "base": 0.038497,
+    "sample": "in"
+  },
+  {
+    "year": 2016,
+    "base": -0.057368,
+    "sample": "out"
+  },
+  {
+    "year": 2017,
+    "base": 0.063244,
+    "sample": "out"
+  },
+  {
+    "year": 2018,
+    "base": -0.028613,
+    "sample": "out"
+  },
+  {
+    "year": 2019,
+    "base": 0.008532,
+    "sample": "out"
+  },
+  {
+    "year": 2020,
+    "base": -0.021819,
+    "sample": "out"
+  },
+  {
+    "year": 2021,
+    "base": 0.020817,
+    "sample": "out"
+  },
+  {
+    "year": 2022,
+    "base": 0.076234,
+    "sample": "out"
+  },
+  {
+    "year": 2023,
+    "base": -0.028912,
+    "sample": "out"
+  },
+  {
+    "year": 2024,
+    "base": -0.008566,
+    "sample": "out"
+  },
+  {
+    "year": 2025,
+    "base": 0.008649,
+    "sample": "out"
+  },
+  {
+    "year": 2026,
+    "base": 0.029668,
+    "sample": "out"
+  }
+]

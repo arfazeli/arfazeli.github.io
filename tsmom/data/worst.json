@@ -1,0 +1,122 @@
+[
+  {
+    "sample": "in",
+    "month": "2008-10",
+    "market": -0.172,
+    "strategy": 0.018863
+  },
+  {
+    "sample": "in",
+    "month": "2009-02",
+    "market": -0.1014,
+    "strategy": 0.009258
+  },
+  {
+    "sample": "in",
+    "month": "2008-09",
+    "market": -0.0935,
+    "strategy": 0.022496
+  },
+  {
+    "sample": "in",
+    "month": "2008-06",
+    "market": -0.0843,
+    "strategy": 0.019205
+  },
+  {
+    "sample": "in",
+    "month": "2009-01",
+    "market": -0.0809,
+    "strategy": 0.004947
+  },
+  {
+    "sample": "in",
+    "month": "2010-05",
+    "market": -0.079,
+    "strategy": -0.025461
+  },
+  {
+    "sample": "in",
+    "month": "2008-11",
+    "market": -0.0774,
+    "strategy": 0.016792
+  },
+  {
+    "sample": "in",
+    "month": "2011-09",
+    "market": -0.0757,
+    "strategy": -0.030185
+  },
+  {
+    "sample": "in",
+    "month": "2008-01",
+    "market": -0.0632,
+    "strategy": 0.002287
+  },
+  {
+    "sample": "in",
+    "month": "2012-05",
+    "market": -0.0617,
+    "strategy": 0.020879
+  },
+  {
+    "sample": "out",
+    "month": "2020-03",
+    "market": -0.1335,
+    "strategy": -0.006894
+  },
+  {
+    "sample": "out",
+    "month": "2018-12",
+    "market": -0.0955,
+    "strategy": -0.009831
+  },
+  {
+    "sample": "out",
+    "month": "2022-04",
+    "market": -0.0941,
+    "strategy": 0.022285
+  },
+  {
+    "sample": "out",
+    "month": "2022-09",
+    "market": -0.0934,
+    "strategy": 0.036051
+  },
+  {
+    "sample": "out",
+    "month": "2022-06",
+    "market": -0.084,
+    "strategy": 0.02282
+  },
+  {
+    "sample": "out",
+    "month": "2020-02",
+    "market": -0.0815,
+    "strategy": -0.012625
+  },
+  {
+    "sample": "out",
+    "month": "2018-10",
+    "market": -0.0764,
+    "strategy": -0.006553
+  },
+  {
+    "sample": "out",
+    "month": "2019-05",
+    "market": -0.0692,
+    "strategy": 0.012015
+  },
+  {
+    "sample": "out",
+    "month": "2025-03",
+    "market": -0.0639,
+    "strategy": -0.007523
+  },
+  {
+    "sample": "out",
+    "month": "2022-12",
+    "market": -0.0638,
+    "strategy": 0.00434
+  }
+]

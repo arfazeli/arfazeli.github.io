@@ -1,0 +1,51 @@
+[
+  {
+    "cost_bp": 0.0,
+    "run_id": 50,
+    "net_sharpe": 0.818024,
+    "net_ann_mean": 0.035864,
+    "ann_cost": 0.0
+  },
+  {
+    "cost_bp": 2.5,
+    "run_id": 51,
+    "net_sharpe": 0.802478,
+    "net_ann_mean": 0.035173,
+    "ann_cost": 0.000691
+  },
+  {
+    "cost_bp": 5.0,
+    "run_id": 52,
+    "net_sharpe": 0.786912,
+    "net_ann_mean": 0.034482,
+    "ann_cost": 0.001382
+  },
+  {
+    "cost_bp": 10.0,
+    "run_id": 53,
+    "net_sharpe": 0.755721,
+    "net_ann_mean": 0.0331,
+    "ann_cost": 0.002765
+  },
+  {
+    "cost_bp": 15.0,
+    "run_id": 54,
+    "net_sharpe": 0.724457,
+    "net_ann_mean": 0.031717,
+    "ann_cost": 0.004147
+  },
+  {
+    "cost_bp": 20.0,
+    "run_id": 55,
+    "net_sharpe": 0.693124,
+    "net_ann_mean": 0.030335,
+    "ann_cost": 0.005529
+  },
+  {
+    "cost_bp": 25.0,
+    "run_id": 56,
+    "net_sharpe": 0.661729,
+    "net_ann_mean": 0.028953,
+    "ann_cost": 0.006912
+  }
+]

@@ -37,9 +37,12 @@
     }
     </script>
 
+    <meta name="color-scheme" content="light dark">
+    <script>(function(){var m=matchMedia('(prefers-color-scheme: dark)');function a(){document.documentElement.setAttribute('data-bs-theme',m.matches?'dark':'light')}a();m.addEventListener('change',a)})();</script>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="dark.css">
     <style>
         /* project navigation */
         .filter-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 1.5rem; }
@@ -183,7 +186,7 @@
                             <div class="col-md-6">
                                 <div class="skill-box h-100">
                                     <span class="skills-label">Languages &amp; libraries</span>
-                                    <div class="skills-chips"><button type="button" class="skill-chip has-proj" data-p="simple-hpc">C++</button><button type="button" class="skill-chip has-proj" data-p="lbmtorch chns tfm ch limiters euler1d simple-py scgs">Python</button><span class="skill-chip">MATLAB</span><button type="button" class="skill-chip has-proj" data-p="euler1d simple-py scgs">NumPy</button><button type="button" class="skill-chip has-proj" data-p="simple-py">Numba</button><button type="button" class="skill-chip has-proj" data-p="lbmtorch">PyTorch</button><span class="skill-chip">scikit-learn</span><span class="skill-chip">pandas</span><span class="skill-chip">SymPy</span><span class="skill-chip">Matplotlib</span><button type="button" class="skill-chip has-proj" data-p="chns tfm ch limiters">NGSolve</button><span class="skill-chip">pytest</span></div>
+                                    <div class="skills-chips"><button type="button" class="skill-chip has-proj" data-p="simple-hpc">C++</button><button type="button" class="skill-chip has-proj" data-p="lbmtorch chns tfm ch limiters euler1d simple-py scgs tsmom">Python</button><span class="skill-chip">MATLAB</span><button type="button" class="skill-chip has-proj" data-p="euler1d simple-py scgs">NumPy</button><button type="button" class="skill-chip has-proj" data-p="simple-py">Numba</button><button type="button" class="skill-chip has-proj" data-p="lbmtorch">PyTorch</button><span class="skill-chip">scikit-learn</span><button type="button" class="skill-chip has-proj" data-p="tsmom">pandas</button><span class="skill-chip">SymPy</span><span class="skill-chip">Matplotlib</span><button type="button" class="skill-chip has-proj" data-p="chns tfm ch limiters">NGSolve</button><button type="button" class="skill-chip has-proj" data-p="tsmom">pytest</button></div>
                                 </div>
                             </div>
                             <div class="col-md-6">
@@ -204,9 +207,15 @@
                                     <div class="skills-chips"><button type="button" class="skill-chip has-proj" data-p="simple-hpc">C++17</button><button type="button" class="skill-chip has-proj" data-p="simple-hpc">MPI</button><button type="button" class="skill-chip has-proj" data-p="simple-hpc">OpenMP</button><button type="button" class="skill-chip has-proj" data-p="simple-hpc">NUMA</button><button type="button" class="skill-chip has-proj" data-p="simple-hpc">HIP / ROCm</button><button type="button" class="skill-chip has-proj" data-p="simple-hpc lbmtorch">CUDA</button><button type="button" class="skill-chip has-proj" data-p="simple-hpc">rocprofv3</button></div>
                                 </div>
                             </div>
+                            <div class="col-md-6">
+                                <div class="skill-box h-100">
+                                    <a class="skills-label" href="#/projects/quant" data-goto="quant">Quantitative methods</a>
+                                    <div class="skills-chips"><button type="button" class="skill-chip has-proj" data-p="tsmom">Backtesting</button><button type="button" class="skill-chip has-proj" data-p="tsmom">Time-series momentum</button><button type="button" class="skill-chip has-proj" data-p="tsmom">Bootstrap inference</button><button type="button" class="skill-chip has-proj" data-p="tsmom">Factor regressions</button><button type="button" class="skill-chip has-proj" data-p="tsmom">Deflated Sharpe ratio</button><button type="button" class="skill-chip has-proj" data-p="tsmom">SQL</button></div>
+                                </div>
+                            </div>
                         </div>
 
-                        <a href="#/projects" class="see-all" data-goto="all">See all 12 projects →</a>
+                        <a href="#/projects" class="see-all" data-goto="all">See all 13 projects →</a>
                     </div>
 
                     <!-- ── Projects Tab ── -->
@@ -215,6 +224,7 @@
                             <button type="button" class="filter-chip active" data-filter="all" aria-pressed="true">All <span class="chip-count"></span></button>
                             <button type="button" class="filter-chip" data-filter="hpc" aria-pressed="false">HPC &amp; performance <span class="chip-count"></span></button>
                             <button type="button" class="filter-chip" data-filter="sciml" aria-pressed="false">Scientific ML <span class="chip-count"></span></button>
+                            <button type="button" class="filter-chip" data-filter="quant" aria-pressed="false">Quantitative finance <span class="chip-count"></span></button>
                             <button type="button" class="filter-chip" data-filter="dg" aria-pressed="false">High-order DG <span class="chip-count"></span></button>
                             <button type="button" class="filter-chip" data-filter="industrial" aria-pressed="false">Industrial CFD <span class="chip-count"></span></button>
                             <button type="button" class="filter-chip" data-filter="foundations" aria-pressed="false">Foundational solvers <span class="chip-count"></span></button>
@@ -263,6 +273,19 @@
                                         <p class="card-text">Differentiable 2D lattice Boltzmann solver in PyTorch: recovers viscosity, reshapes an obstacle for less drag, and trains a neural collision operator.</p>
                                         <div class="project-tags"><span>PyTorch</span><span>Lattice Boltzmann</span><span>Scientific ML</span></div>
                                         <div class="d-flex flex-wrap column-gap-3"><a href="lbmtorch.html" class="compact-link">Case study →</a><a href="https://github.com/arfazeli/lbmtorch" target="_blank" rel="noopener" class="compact-link">View on GitHub →</a></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-sm-6 col-lg-4 project-item" data-id="tsmom" data-theme="quant">
+                                <div class="card compact-card h-100">
+                                    <div class="compact-media-wrap">
+                                <a href="tsmom/index.html"><img src="tsmom/img/fig1_cumulative.png" class="compact-media" loading="lazy" decoding="async" alt="Growth of one dollar in the time-series momentum strategy, 2003 to 2026, with the out-of-sample period shaded"></a>
+                                    </div>
+                                    <div class="card-body">
+                                        <h5 class="card-title">Time-Series Momentum on ETFs: Replication and Out-of-Sample Test</h5>
+                                        <p class="card-text">Cross-asset trend-following on 27 ETFs in Python and SQLite. Net Sharpe 0.79 in-sample and 0.14 on 2016&ndash;2026 data, tested once. Includes bootstrap inference, factor regressions, benchmarks and a futures check.</p>
+                                        <div class="project-tags"><span>Python</span><span>SQLite</span><span>Backtesting</span><span>Statistics</span></div>
+                                        <div class="d-flex flex-wrap column-gap-3"><a href="tsmom/index.html" class="compact-link">Case study →</a><a href="https://github.com/arfazeli/q_tsmom" target="_blank" rel="noopener" class="compact-link">View on GitHub →</a></div>
                                     </div>
                                 </div>
                             </div>
