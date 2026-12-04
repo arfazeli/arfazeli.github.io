@@ -186,13 +186,13 @@
                             <div class="col-md-6">
                                 <div class="skill-box h-100">
                                     <span class="skills-label">Languages &amp; libraries</span>
-                                    <div class="skills-chips"><button type="button" class="skill-chip has-proj" data-p="simple-hpc">C++</button><button type="button" class="skill-chip has-proj" data-p="lbmtorch chns tfm ch limiters euler1d simple-py scgs tsmom">Python</button><span class="skill-chip">MATLAB</span><button type="button" class="skill-chip has-proj" data-p="euler1d simple-py scgs">NumPy</button><button type="button" class="skill-chip has-proj" data-p="simple-py">Numba</button><button type="button" class="skill-chip has-proj" data-p="lbmtorch">PyTorch</button><span class="skill-chip">scikit-learn</span><button type="button" class="skill-chip has-proj" data-p="tsmom">pandas</button><span class="skill-chip">SymPy</span><span class="skill-chip">Matplotlib</span><button type="button" class="skill-chip has-proj" data-p="chns tfm ch limiters">NGSolve</button><button type="button" class="skill-chip has-proj" data-p="tsmom">pytest</button></div>
+                                    <div class="skills-chips"><button type="button" class="skill-chip has-proj" data-p="simple-hpc">C++</button><button type="button" class="skill-chip has-proj" data-p="lbmtorch eoflow chns tfm ch limiters euler1d simple-py scgs tsmom">Python</button><span class="skill-chip">MATLAB</span><button type="button" class="skill-chip has-proj" data-p="euler1d simple-py scgs">NumPy</button><button type="button" class="skill-chip has-proj" data-p="simple-py">Numba</button><button type="button" class="skill-chip has-proj" data-p="lbmtorch">PyTorch</button><button type="button" class="skill-chip has-proj" data-p="eoflow">JAX</button><span class="skill-chip">scikit-learn</span><button type="button" class="skill-chip has-proj" data-p="tsmom">pandas</button><span class="skill-chip">SymPy</span><span class="skill-chip">Matplotlib</span><button type="button" class="skill-chip has-proj" data-p="chns tfm ch limiters">NGSolve</button><button type="button" class="skill-chip has-proj" data-p="tsmom eoflow">pytest</button></div>
                                 </div>
                             </div>
                             <div class="col-md-6">
                                 <div class="skill-box h-100">
                                     <a class="skills-label" href="#/projects/dg" data-goto="dg">Numerical methods</a>
-                                    <div class="skills-chips"><button type="button" class="skill-chip has-proj" data-p="simple-hpc euler1d simple-py scgs">Finite volume</button><span class="skill-chip">Finite difference</span><button type="button" class="skill-chip has-proj" data-p="chns tfm ch limiters">FEM</button><button type="button" class="skill-chip has-proj" data-p="chns tfm ch limiters">DG</button><button type="button" class="skill-chip has-proj" data-p="simple-hpc">Multigrid</button><button type="button" class="skill-chip has-proj" data-p="limiters">Slope limiters</button></div>
+                                    <div class="skills-chips"><button type="button" class="skill-chip has-proj" data-p="simple-hpc euler1d simple-py scgs">Finite volume</button><span class="skill-chip">Finite difference</span><button type="button" class="skill-chip has-proj" data-p="chns tfm ch limiters">FEM</button><button type="button" class="skill-chip has-proj" data-p="chns tfm ch limiters">DG</button><button type="button" class="skill-chip has-proj" data-p="simple-hpc">Multigrid</button><button type="button" class="skill-chip has-proj" data-p="limiters">Slope limiters</button><button type="button" class="skill-chip has-proj" data-p="eoflow">Stiff ODE/DAE integration</button></div>
                                 </div>
                             </div>
                             <div class="col-md-6">
@@ -215,7 +215,7 @@
                             </div>
                         </div>
 
-                        <a href="#/projects" class="see-all" data-goto="all">See all 13 projects →</a>
+                        <a href="#/projects" class="see-all" data-goto="all">See all 14 projects →</a>
                     </div>
 
                     <!-- ── Projects Tab ── -->
@@ -224,6 +224,7 @@
                             <button type="button" class="filter-chip active" data-filter="all" aria-pressed="true">All <span class="chip-count"></span></button>
                             <button type="button" class="filter-chip" data-filter="hpc" aria-pressed="false">HPC &amp; performance <span class="chip-count"></span></button>
                             <button type="button" class="filter-chip" data-filter="sciml" aria-pressed="false">Scientific ML <span class="chip-count"></span></button>
+                            <button type="button" class="filter-chip" data-filter="process" aria-pressed="false">Process simulation <span class="chip-count"></span></button>
                             <button type="button" class="filter-chip" data-filter="quant" aria-pressed="false">Quantitative finance <span class="chip-count"></span></button>
                             <button type="button" class="filter-chip" data-filter="dg" aria-pressed="false">High-order DG <span class="chip-count"></span></button>
                             <button type="button" class="filter-chip" data-filter="industrial" aria-pressed="false">Industrial CFD <span class="chip-count"></span></button>
@@ -273,6 +274,21 @@
                                         <p class="card-text">Differentiable 2D lattice Boltzmann solver in PyTorch: recovers viscosity, reshapes an obstacle for less drag, and trains a neural collision operator.</p>
                                         <div class="project-tags"><span>PyTorch</span><span>Lattice Boltzmann</span><span>Scientific ML</span></div>
                                         <div class="d-flex flex-wrap column-gap-3"><a href="lbmtorch.html" class="compact-link">Case study →</a><a href="https://github.com/arfazeli/lbmtorch" target="_blank" rel="noopener" class="compact-link">View on GitHub →</a></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-sm-6 col-lg-4 project-item" data-id="eoflow" data-theme="process">
+                                <div class="card compact-card h-100">
+                                    <div class="compact-media-wrap">
+                                <a href="https://github.com/arfazeli/eoflow" target="_blank" rel="noopener"><video class="compact-media lazy-video" autoplay muted loop playsinline preload="none" poster="assets/eoflow/williams-otto-step-poster.jpg" aria-label="Williams&ndash;Otto recycle flowsheet and its product flow after a 10% step in feed B, simulated with eoflow">
+                                    <source data-src="assets/eoflow/williams-otto-step.mp4" type="video/mp4">
+                                </video></a>
+                                    </div>
+                                    <div class="card-body">
+                                        <h5 class="card-title">An Equation-Oriented Process Simulator in JAX</h5>
+                                        <p class="card-text">Flowsheets of mixers, flash drums and reactors solved as one Newton system, with Peng&ndash;Robinson thermodynamics and a stiff BDF integrator for plant dynamics. Reproduces the Williams&ndash;Otto plant's published 121.1% ROI.</p>
+                                        <div class="project-tags"><span>JAX</span><span>Process simulation</span><span>Stiff DAEs</span></div>
+                                        <a href="https://github.com/arfazeli/eoflow" target="_blank" rel="noopener" class="compact-link">View on GitHub →</a>
                                     </div>
                                 </div>
                             </div>
